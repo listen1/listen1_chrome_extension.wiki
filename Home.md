@@ -5,6 +5,8 @@ Listen 1 Chrome Extension
 
 FAQ
 ----
+Q: Chrome插件版如何安装？  
+A: 这有一篇详细的安装说明，已经很详细了：https://zhuanlan.zhihu.com/p/30168722
 
 Q: 插件有下载功能吗？
 
